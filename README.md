@@ -1,6 +1,8 @@
-# ⚡ THOR — GOD OF THUNDER (GTA VI Mod)
+# Version modifiée du mod Thor - God of Thunder d'ilovemilk, avec son autorisation
 
-A full Thor transformation mod for GTA VI: Mjolnir, real thunderstorms, flight, lightning powers and a "THUNDER POWER" meter that changes the weather and unlocks a Super Charge.
+> *Modified version of ilovemilk's Thor - God of Thunder mod, published with his authorization.*
+> **Original mod :** https://gta6-mods.fr/thor-god-of-thunder/ — by **ilovemilk** (with Claudia & Astra). All credits for the base mod (script, suit, cape, hammer, animations, sounds) go to ilovemilk.
+> This version adds new powers, a rebuilt in-game menu and fixes — see « What changed » / « Ce qui a changé » in each language below.
 
 ---
 
@@ -47,6 +49,25 @@ A full Thor transformation mod for GTA VI: Mjolnir, real thunderstorms, flight, 
 | Menu (rebind every key + settings) | **PAGE DOWN** |
 
 *All keys can be changed in the in-game menu (PAGE DOWN). In the menu: **LB / RB** (gamepad) or **Q / E** (keyboard) switch tabs; **B** or Backspace closes it.*
+
+### What changed vs the original mod (v4)
+
+This repo is a modified version of **Thor - God of Thunder v4** by **ilovemilk** (with Claudia & Astra) — https://gta6-mods.fr/thor-god-of-thunder/ — republished with his authorization. Added or modified on top of the original:
+
+- **THUNDER POWER meter reworked**: +10% to everything per 10% charged, and a **60 s Super Charge** at 100%.
+- **Weather now follows the meter**: sun → wind → fog → rain → thunder (the original only had the storm during the transformation).
+- **The Great Cleanup**: the thrown hammer sweeps 80 m around itself AND around Thor, re-striking every enemy every 0.6 s.
+- **Iron-Man-style lock-on boxes** on every hammer target.
+- **Capture Bolt (Y)**: lightning handcuffs NPCs (100 m, up to 25 at a time) and levitates them 2 m above the ground.
+- **Sky throw**: hammer hurled upward = blast around Thor, scaled by the meter.
+- **Vortex** (D-pad down): pulls everything in, then everything explodes.
+- **Lightning teleport** to the active GPS waypoint (D-pad left).
+- **Chaos of Asgard** (B): nearby NPCs turn on each other.
+- **Automatic force field** that charges in combat and repels cars and NPCs.
+- Hammer **range and speed boosted**: 110 m → 260 m on full charge.
+- **Keys panel + menu built into the script**: rebindable keys, settings, gamepad navigation (LB/RB tabs, B to close). No more separate art library, menu images or menu plugin (v4's `lib/thor_art.luau`, `thor_ui/`, vise-menu).
+- **No lightning arcs on Thor's body** — the effects stay on the hammer and its strikes.
+- Suit pack: the **storm armor** (by Astra) instead of the v4 « norse » armor.
 
 ### Dependencies
 - **GTA VI** — version **1.0.2.1**.
@@ -108,6 +129,25 @@ A full Thor transformation mod for GTA VI: Mjolnir, real thunderstorms, flight, 
 
 *Todas las teclas se pueden cambiar en el menú del juego (PAGE DOWN). En el menú: **LB / RB** (mando) o **Q / E** (teclado) cambian de pestaña; **B** o Retroceso lo cierra.*
 
+### Qué cambió respecto al mod original (v4)
+
+Este repositorio es una versión modificada del **Thor - God of Thunder v4** de **ilovemilk** (con Claudia & Astra) — https://gta6-mods.fr/thor-god-of-thunder/ — publicada con su autorización. Añadido o modificado respecto al original:
+
+- **Barra PODER TRUENO rehecha**: +10% a todo por cada 10% cargado y una **SUPER CARGA de 60 s** al 100%.
+- **El clima sigue la barra**: sol → viento → niebla → lluvia → tormenta (el original solo tenía tormenta durante la transformación).
+- **La Gran Limpieza**: el martillo lanzado barre 80 m a su alrededor Y alrededor de Thor, impactando cada 0,6 s.
+- **Cajas de bloqueo estilo Iron Man** sobre cada objetivo del martillo.
+- **Rayo de Captura (Y)**: «esposas» de relámpago a los PNJ (100 m, hasta 25 a la vez) y los levita 2 m sobre el suelo.
+- **Lanzamiento aéreo**: martillo hacia arriba = explosión alrededor de Thor, según la barra.
+- **Vórtice** (cruz abajo): atrae todo y luego todo explota.
+- **Teletransporte relámpago** al waypoint GPS activo (cruz izquierda).
+- **Caos de Asgard** (B): los PNJ cercanos se vuelven los unos contra los otros.
+- **Campo de fuerza automático** que se carga al pelear y repele coches y PNJ.
+- **Alcance y velocidad del martillo aumentados**: 110 m → 260 m con carga completa.
+- **Panel de teclas y menú integrados en el script**: teclas reasignables, ajustes, navegación con mando (pestañas LB/RB, B para cerrar). Ya no hacen falta la librería de arte, las imágenes del menú ni el plugin de menú (`lib/thor_art.luau`, `thor_ui/`, vise-menu del v4).
+- **Sin arcos de relámpago en el cuerpo de Thor** — los efectos quedan en el martillo y sus impactos.
+- Pack de armadura: la **armadura storm** (de Astra) en lugar de la armadura « norse » del v4.
+
 ### Dependencias
 - **GTA VI** — versión **1.0.2.1**.
 - **Cargador de scripts VISE** para GTA VI (scripts Luau, VISE C ABI 1.1), instalado con el setup ViceHook/vodka.
@@ -167,6 +207,25 @@ A full Thor transformation mod for GTA VI: Mjolnir, real thunderstorms, flight, 
 | Menu (réassigner les touches + réglages) | **PAGE DOWN** |
 
 *Toutes les touches sont modifiables dans le menu du jeu (PAGE DOWN). Dans le menu : **LB / RB** (manette) ou **Q / E** (clavier) changent d'onglet ; **B** ou Retour arrière le ferme.*
+
+### Ce qui a changé par rapport au mod original (v4)
+
+Ce dépôt est une version modifiée du **Thor - God of Thunder v4** d'**ilovemilk** (avec Claudia & Astra) — https://gta6-mods.fr/thor-god-of-thunder/ — publiée avec son autorisation. Ajouté ou modifié par rapport à l'original :
+
+- **Jauge PUISSANCE DU FOUDRE retravaillée** : +10% sur tout par 10% chargé, et une **SURCHARGE de 60 s** à 100%.
+- **La météo suit la jauge** : soleil → vent → brouillard → pluie → orage (l'original n'avait l'orage que pendant la transformation).
+- **Le Grand Ménage** : le marteau lancé balaie 80 m autour de lui ET autour de Thor, la foudre frappe à nouveau toutes les 0,6 s.
+- **Box de verrouillage style Iron Man** sur chaque cible du marteau.
+- **Éclair de Capture (Y)** : « menottes » de foudre sur les PNJ (100 m, jusqu'à 25 à la fois) et lévitation à 2 m du sol.
+- **Lance aérien** : marteau envoyé vers le haut = explosion autour de Thor, selon la jauge.
+- **Vortex** (croix bas) : attire tout, puis tout explose.
+- **Téléport de la foudre** vers le waypoint GPS actif (croix gauche).
+- **Chaos d'Asgard** (B) : les PNJ proches se retournent les uns contre les autres.
+- **Champ de force automatique** qui se charge au combat et repousse voitures et PNJ.
+- **Portée et vitesse du marteau augmentées** : 110 m → 260 m en pleine charge.
+- **Panneau de touches + menu intégrés au script** : touches réassignables, réglages, navigation manette (onglets LB/RB, B pour fermer). Plus besoin de la bibliothèque d'art, des images du menu ni d'un plugin de menu (`lib/thor_art.luau`, `thor_ui/`, vise-menu du v4).
+- **Pas d'arcs de foudre sur le corps de Thor** — les effets restent sur le marteau et ses impacts.
+- Pack d'armure : l'**armure storm** (d'Astra) au lieu de l'armure « norse » du v4.
 
 ### Dépendances
 - **GTA VI** — version **1.0.2.1**.
