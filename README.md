@@ -54,14 +54,13 @@ A full Thor transformation mod for GTA VI: Mjolnir, real thunderstorms, flight, 
 - No other dependency. The mod is a single self-contained script (`thor.luau`).
 
 ### Optional files
-- `fonts/bahnschrift.ttf` — UI font (included). Without it, the default font is used.
+- `fonts/bahnschrift.ttf` — UI font (not included in this repo). Without it, the default font is used.
 - Voice lines (not included, add your own): `scripts/sounds/voice_summon.wav`, `voice_arrive.wav`, `voice_flight.wav`, `voice_storm.wav`, `voice_finish.wav`, `voice_leave.wav`. Missing files are simply not played.
 
 ### Installation
 1. Install the VISE loader for GTA VI 1.0.2.1.
 2. Copy the content of `scripts/` (`thor.luau` + `sounds/`) into the game's VISE scripts folder.
-3. Optional: copy `fonts/` the same way.
-4. **Start (or fully restart) the game.** Scripts do not hot-reload: a full game restart is required after installing or updating.
+3. **Start (or fully restart) the game.** Scripts do not hot-reload: a full game restart is required after installing or updating.
 
 ---
 
@@ -115,14 +114,13 @@ A full Thor transformation mod for GTA VI: Mjolnir, real thunderstorms, flight, 
 - Sin otras dependencias. El mod es un único script autocontenido (`thor.luau`).
 
 ### Archivos opcionales
-- `fonts/bahnschrift.ttf` — fuente de la interfaz (incluida). Sin ella se usa la fuente por defecto.
+- `fonts/bahnschrift.ttf` — fuente de la interfaz (no incluida en este repositorio). Sin ella se usa la fuente por defecto.
 - Líneas de voz (no incluidas, añade las tuyas): `scripts/sounds/voice_summon.wav`, `voice_arrive.wav`, `voice_flight.wav`, `voice_storm.wav`, `voice_finish.wav`, `voice_leave.wav`. Los archivos que falten simplemente no se reproducen.
 
 ### Instalación
 1. Instala el cargador VISE para GTA VI 1.0.2.1.
 2. Copia el contenido de `scripts/` (`thor.luau` + `sounds/`) a la carpeta de scripts VISE del juego.
-3. Opcional: copia `fonts/` de la misma manera.
-4. **Inicia (o reinicia completamente) el juego.** Los scripts no se recargan en caliente: hace falta reiniciar el juego por completo tras instalar o actualizar.
+3. **Inicia (o reinicia completamente) el juego.** Los scripts no se recargan en caliente: hace falta reiniciar el juego por completo tras instalar o actualizar.
 
 ---
 
@@ -176,11 +174,10 @@ A full Thor transformation mod for GTA VI: Mjolnir, real thunderstorms, flight, 
 - Aucune autre dépendance. Le mod est un script unique et autonome (`thor.luau`).
 
 ### Fichiers optionnels
-- `fonts/bahnschrift.ttf` — police de l'interface (incluse). Sans elle, la police par défaut est utilisée.
+- `fonts/bahnschrift.ttf` — police de l'interface (non incluse dans ce dépôt). Sans elle, la police par défaut est utilisée.
 - Phrases vocales (non incluses, ajoute les tiennes) : `scripts/sounds/voice_summon.wav`, `voice_arrive.wav`, `voice_flight.wav`, `voice_storm.wav`, `voice_finish.wav`, `voice_leave.wav`. Un fichier manquant n'est tout simplement pas joué.
 
 ### Installation
 1. Installe le chargeur VISE pour GTA VI 1.0.2.1.
 2. Copie le contenu de `scripts/` (`thor.luau` + `sounds/`) dans le dossier de scripts VISE du jeu.
-3. Optionnel : copie `fonts/` de la même façon.
-4. **Lance (ou redémarre complètement) le jeu.** Les scripts ne se rechargent pas à chaud : un redémarrage complet du jeu est nécessaire après l'installation ou une mise à jour.
+3. **Lance (ou redémarre complètement) le jeu.** Les scripts ne se rechargent pas à chaud : un redémarrage complet du jeu est nécessaire après l'installation ou une mise à jour.
